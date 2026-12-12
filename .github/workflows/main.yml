@@ -9,7 +9,7 @@ on:
 
 jobs:
   run-crawler:
-    runs-on: ubuntu-latest  # 使用最新的Ubuntu系统作为运行环境
+    runs-on: ubuntu-22.04
 
     steps:
       # 步骤1：拉取仓库代码
